@@ -799,3 +799,12 @@ section[id], header[id] { scroll-margin-top: 70px; }
     clip-path: circle(45% at 50% 50%);
   }
 }
+
+/* -------------------- Popup de aviso 2027 -------------------- */
+.aviso-modal { border: 0; border-radius: var(--radio); box-shadow: var(--sombra-hover); position: relative; }
+.aviso-modal .modal-body { padding: 2rem 1.75rem 1.75rem; }
+.aviso-cerrar { position: absolute; top: .9rem; right: .9rem; z-index: 2; }
+.aviso-img { width: 120px; height: 120px; object-fit: contain; margin-bottom: .5rem; }
+.aviso-titulo { font-family: var(--font-titulos); font-weight: 700; color: var(--primario-osc); margin-bottom: .75rem; }
+.aviso-lista { background: var(--primario-claro); border-radius: 12px; padding: .7rem 1rem; }
+.aviso-lista i { color: var(--primario-osc); margin-right: .35rem; }
